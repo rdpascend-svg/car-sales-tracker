@@ -44,12 +44,12 @@ for r in range(2, 202):
         ws.cell(row=r, column=c).number_format = "$#,##0"
 
 # Totals row
-total_row = 203
+total_row = 202
 ws.cell(total_row, 1).value = "WEEK TOTAL"
 ws.cell(total_row, 1).font = Font(bold=True, name="Arial")
 for c, col in [(6, "F"), (7, "G"), (8, "H")]:
     cell = ws.cell(total_row, c)
-    cell.value = f"=SUM({col}2:{col}202)"
+    cell.value = f"=SUM({col}2:{col}201)"
     cell.number_format = "$#,##0"
     cell.font = Font(bold=True, name="Arial")
     cell.fill = PatternFill("solid", start_color="D6E4F0")
